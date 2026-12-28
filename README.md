@@ -47,11 +47,25 @@ I believe in learning through experimentation, building practical tools, and con
 <img src="https://skillicons.dev/icons?i=linux,kali,windows,git,github,docker,mysql" />
 </p>
 
-**Cybersecurity Technologies**
 
-`OpenSearch` `SIEM` `SOAR` `Scapy` `Nmap` `Wireshark`
-`Ghidra` `Sysmon` `Fluent Bit` `VirusTotal`
-`AbuseIPDB` `MITRE ATT&CK` `DNS` `HTTP`
+### 🛡️ Cybersecurity Technologies
+
+<p align="left">
+  <img src="https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white" />
+  <img src="https://img.shields.io/badge/SIEM-00A36C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SOAR-00A36C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Scapy-1A1A1A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ghidra-FF6B35?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Sysmon-0078D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Fluent_Bit-49BDA5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white" />
+  <img src="https://img.shields.io/badge/AbuseIPDB-00A36C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-FF4444?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DNS-005EB8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/HTTP-555555?style=for-the-badge" />
+</p>
 
 ---
 
