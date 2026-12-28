@@ -9,7 +9,7 @@
 
 <br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&color=161b22)](https://github.com/YOUR_USERNAME?tab=followers)
+[![GitHub followers](https://img.shields.io/github/followers/a-skera?style=for-the-badge&logo=github&color=161b22)](https://github.com/a-skera?tab=followers)
 [![GitHub Stars](https://img.shields.io/github/stars/YOUR_USERNAME?style=for-the-badge&logo=github&color=161b22)](https://github.com/YOUR_USERNAME?tab=repositories)
 
 </div>
