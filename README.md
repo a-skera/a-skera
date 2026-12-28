@@ -5,7 +5,7 @@
 
 ### Security Operations | Network Security | Automation | Reverse Engineering
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=650&lines=Building+Cybersecurity+Solutions;Engineering+Security+Tools;SIEM+%7C+SOAR+%7C+Threat+Intelligence;Automating+Security+Operations;Learn+%2F+Build+%2F+Analyze+%2F+Secure" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=650&lines=Building+Cybersecurity+Solutions;Engineering+Security+Tools;SIEM+%7C+SOAR+%7C+Threat+Intelligence;Automating+Security+Operations;Learn+%2F+Build+%2F+Analyze+%2F+Secure;01000101+01001110+01000100+01001100+01000101+01010011+01010011" />
 
 <br/>
 
