@@ -108,17 +108,18 @@ An AI-driven Security Operations platform integrating multiple cybersecurity cap
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=a-skera&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=github_dark" width="95%" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-skera&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+<br/><br/>
 
-<br/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=github_dark" width="45%" />
 
-<img src="https://streak-stats.demolab.com?user=a-skera&theme=tokyonight&hide_border=true&background=0D1117" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YOUR_USERNAME&theme=github_dark" width="45%" />
 
 </div>
 
