@@ -48,7 +48,7 @@ I believe in learning through experimentation, building practical tools, and con
 </p>
 
 
-### 🛡️ Cybersecurity Technologies
+**Cybersecurity Technologies**
 
 <p align="left">
   <img src="https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white" />
