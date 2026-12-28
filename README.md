@@ -10,7 +10,7 @@
 <br/>
 
 [![GitHub followers](https://img.shields.io/github/followers/a-skera?style=for-the-badge&logo=github&color=161b22)](https://github.com/a-skera?tab=followers)
-[![GitHub Stars](https://img.shields.io/github/stars/YOUR_USERNAME?style=for-the-badge&logo=github&color=161b22)](https://github.com/YOUR_USERNAME?tab=repositories)
+[![GitHub Stars](https://img.shields.io/github/stars/a-skera?style=for-the-badge&logo=github&color=161b22)](https://github.com/a-skera?tab=repositories)
 
 </div>
 
@@ -89,13 +89,13 @@ A collection of hands-on experiments, scripts, and tools exploring:
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=a-skera&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-skera&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" />
+<img src="https://streak-stats.demolab.com?user=a-skera&theme=tokyonight&hide_border=true&background=0D1117" />
 
 </div>
 
