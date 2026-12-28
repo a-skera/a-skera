@@ -66,7 +66,7 @@ An ongoing cybersecurity project focused on integrating security operations capa
 
 `Python` `React` `FastAPI` `OpenSearch` `PySide6`
 
-### 🕵️ ARP Guardian
+### 🕵️ ARP-D
 
 A network defense tool concept focused on monitoring ARP traffic, identifying suspicious IP-to-MAC mapping changes, and detecting potential ARP spoofing activity.
 
